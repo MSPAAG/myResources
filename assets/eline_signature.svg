@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1756" height="748" viewBox="0 0 439 187">
+  <style>
+    .signature-image {
+      filter: none;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .signature-image {
+        filter: brightness(0) invert(1);
+      }
+    }
+  </style>
+  <image class="signature-image" href="../eline_signature.svg" x="0" y="0" width="439" height="187" />
+</svg>
